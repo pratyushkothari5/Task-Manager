@@ -1,5 +1,7 @@
 # Task Manager
 
+Maintained by Pratyush Kothari.
+
 This workspace contains two independent projects:
 
 * `backend/` - Node.js, Express.js, MongoDB, JWT auth
