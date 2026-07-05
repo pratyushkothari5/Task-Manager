@@ -55,7 +55,6 @@ This workspace contains two independent projects:
 * MongoDB-backed user and task schemas
 
 ## Notes
-
 * Admins can generate invite codes from the dashboard. The database stores only the hash, and the plain code is shown once when created.
 * The app uses bearer tokens stored in local storage for session persistence.
 * The seed script now creates only one admin account from backend env vars, so old demo users are removed when you reseed.
